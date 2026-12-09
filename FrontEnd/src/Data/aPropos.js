@@ -1,8 +1,9 @@
+// Contenu des Collapse de la page À propos
 const aPropos = [ 
   {
     id: 0,
     title: "Fiabilité",
-    info: "Les annoces postées sur Kasa garantissent une fiabilité totale. Les photos sont conformes aux logements, et toutes les informations sont régulièrement vérifiées par nos équipes.",
+    info: "Les annonces postées sur Kasa garantissent une fiabilité totale. Les photos sont conformes aux logements, et toutes les informations sont régulièrement vérifiées par nos équipes.",
   }, 
   {
     id: 1,
@@ -12,7 +13,7 @@ const aPropos = [
   {
     id: 2,
     title: "Service",
-    info: "La qualité de nos services est au coeur de notre engagement chez kasa. Nous veillons à ce que chaque interaction, que ce soit avec nos locataires, soit empreinte de respect et de bienveillance.",
+    info: "La qualité de nos services est au cœur de notre engagement chez Kasa. Nous veillons à ce que chaque interaction, que ce soit avec nos hôtes ou nos locataires, soit empreinte de respect et de bienveillance.",
   },
   {
     id: 3,
@@ -22,4 +23,3 @@ const aPropos = [
 ];
 
 export default aPropos;
-// Contenu des Collapse de la page À propos

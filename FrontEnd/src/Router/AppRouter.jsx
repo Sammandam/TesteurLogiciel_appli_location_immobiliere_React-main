@@ -6,9 +6,7 @@ import NotFound from "../Pages/NotFound/NotFound";
 import { BrowserRouter } from "react-router"; // active la navigation entre les pages
 import Layout from "../Composants/Layout/Layout"; // structure commune : Header + page + Footer
 
-  
-
-// Composant principal : associe chaque adresse à une page, à l'intérieur du Layout
+// Routeur : contient toutes les routes de l'application
 export default function AppRouter() {
   return ( // envoie le contenu en JSX à React
     <BrowserRouter>

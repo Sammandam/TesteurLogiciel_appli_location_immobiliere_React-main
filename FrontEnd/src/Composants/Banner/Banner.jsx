@@ -1,6 +1,6 @@
 import "./Banner.css"; // style de la bannière
 
-// Bannière réutilisable : reçoit une image, un texte alternatif et un titre (facultatifs)
+// Bannière réutilisable : reçoit une image, un texte alternatif et un titre 
 export default function Banner(props) {
   return ( // envoie le contenu en JSX à React
     <section className="banner">

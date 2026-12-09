@@ -7,11 +7,11 @@ import Collapse from "./Collapse"; // le composant à tester
 // On vérifie son état initial, puis chaque changement d'état au clic
 describe("Collapse", () => {
   // Prop "title"
-  test("affiche le titre reçu en props", () => {
+  test("affiche le titre reçu en props", () => { 
     // Préparer : on affiche le Collapse avec un titre
     render(<Collapse title="Fiabilité">Texte</Collapse>);
     // Vérifier : le bouton porte bien ce titre
-    expect(screen.getByRole("button", { name: "Fiabilité" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Fiabilité" })).toBeInTheDocument(); 
   });
 
   // Prop "children"

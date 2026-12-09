@@ -8,6 +8,6 @@ export default defineConfig({
   // Configuration des tests
   test: {
     environment: "jsdom", // simule un navigateur
-    setupFiles: "./src/setupTests.js", // fichier exécuté avant les tests
+    setupFiles: "./src/setupTests.js", // fichier exécuté avant chaque fichier de test
   },
 })

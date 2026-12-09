@@ -2,10 +2,10 @@
 import { StrictMode } from "react"; // mode de vérification : signale les erreurs pendant le développement
 import { createRoot } from "react-dom/client"; // relie React à la page HTML
 import "./index.css";
-import App from "./App.jsx"; // composant principal, qui contient les routes 
+import App from "./App.jsx"; // composant principal de l'application 
 
 // Récupère la div "root" de index.html et y affiche l'application
-createRoot(document.getElementById("root")).render(
+createRoot(document.getElementById("root")).render( 
   <StrictMode> {/*active le mode de vérification*/}
     <App /> 
   </StrictMode>

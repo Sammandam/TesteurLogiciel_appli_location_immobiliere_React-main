@@ -37,7 +37,7 @@ export default function Slideshow(props) {
             <img src={arrowRight} alt="Photo suivante" />
           </button>
           <p className="slideshow__counter" translate="no">
-            {index + 1}/{total}
+            {index + 1}/{total} 
           </p>
         </>
       )}

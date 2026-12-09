@@ -24,7 +24,7 @@ export default function Home() {
       <Banner image={imageAccueil} titre="Chez vous, partout et ailleurs" alt="Falaises au bord de la mer" />
       <section className="home__gallery">
         {/* Une carte par logement */}
-        {logements.map((logement) => ( // parcourt la liste des logments et créé une carte pour chacun
+        {logements.map((logement) => ( // parcourt la liste des logements et crée une carte pour chacun
           <Card
             key={logement.id} // clé unique pour chaque carte
             id={logement.id} 
