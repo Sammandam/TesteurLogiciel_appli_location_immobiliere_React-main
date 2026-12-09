@@ -1,6 +1,6 @@
 import { describe, test, expect } from "vitest"; // outils de test
 import { render, screen } from "@testing-library/react"; // affiche le composant
-import Banner from "./Banner"; // le composant à tester
+import Banner from "../Composants/Banner/Banner"; // le composant à tester
 
 // Tests du composant Banner (composant sans state)
 describe("Banner", () => { // regroupe les tests du composant Banner

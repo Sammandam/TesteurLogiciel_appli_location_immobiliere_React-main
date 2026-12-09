@@ -1,7 +1,7 @@
 import { describe, test, expect } from "vitest"; // outils de test : regrouper, décrire et vérifier
 import { render, screen } from "@testing-library/react"; // render affiche le composant, screen cherche ses éléments
 import userEvent from "@testing-library/user-event"; // simule les actions de l'utilisateur (clics)
-import Collapse from "./Collapse"; // le composant à tester
+import Collapse from "../Composants/Collapse/Collapse"; // le composant à tester
 
 // Tests du composant Collapse (composant avec state)
 // On vérifie son état initial, puis chaque changement d'état au clic
