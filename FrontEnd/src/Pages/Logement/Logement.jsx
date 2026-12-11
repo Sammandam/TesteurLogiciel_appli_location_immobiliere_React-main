@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react"; // hooks de React
 import { useParams, Navigate } from "react-router"; // lit l'id dans l'adresse, et permet de rediriger
-
 import Slideshow from "../../Composants/Slideshow/Slideshow"; // le carrousel
 import Tag from "../../Composants/Tag/Tag"; // une étiquette
 import "./Logement.css"; // style de la page Logement

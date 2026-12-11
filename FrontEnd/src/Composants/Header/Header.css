@@ -1,22 +1,25 @@
 header {
-    background-color: white;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 100px;
+  max-width: 1440px; /* largeur maximale de la maquette */
+  margin: auto;
+  width: 100%;
 }
 
 Nav ul {
-    display: flex;
-    list-style-type: none;
-    gap: 30px;
+  display: flex;
+  list-style-type: none;
+  gap: 30px;
 }
 
 Nav ul li a {
-    color: black;
-    font-size: 18px;
-    text-decoration: none;
-    font-weight: 400;
+  color: black;
+  font-size: 18px;
+  text-decoration: none;
+  font-weight: 400;
 }
 
 .header__logo {

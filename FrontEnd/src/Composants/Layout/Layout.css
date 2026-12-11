@@ -1,12 +1,10 @@
-.main {
-  padding: 0 50px;
-  min-height: 60vh;
-}
-
 /* Contenu de la page : prend tout l'espace libre, ce qui pousse le Footer en bas */
 .main {
   padding: 0 100px;
-  flex: 1;
+  flex: 1; /* prend tout l'espace libre entre le Header et le Footer */
+  width: 100%;
+  max-width: 1440px;
+  margin: auto;
 }
 
 /* Mobile : marges réduites */
