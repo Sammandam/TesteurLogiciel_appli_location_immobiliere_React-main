@@ -30,7 +30,7 @@
 /* Mobile : textes plus petits */
 @media (max-width: 768px) {
   .notfound {
-    padding: 100px 0 60px;
+    padding: 0px;
   }
 
   .notfound__title {

@@ -11,6 +11,6 @@
 @media (max-width: 768px) {
   .main {
     padding: 0 20px;
-    flex: none;
+    flex: 1;
   }
 }

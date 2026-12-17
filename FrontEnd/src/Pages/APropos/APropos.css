@@ -6,6 +6,11 @@
   margin: 0 auto;
 }
 
+/* Bannière de la page À propos : calque plus léger, donc image plus lumineuse */
+.apropos .banner::after {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
 /* Mobile : Collapse plus rapprochés */
 @media (max-width: 768px) {
   .apropos__list {
